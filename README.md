@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:064e3b,55:0f766e,100:0f172a&height=145&section=header&text=MOREEZKY&fontSize=44&fontColor=ecfdf5&fontAlignY=48&desc=Informatics%20Student%20%E2%80%A2%20Surabaya%2C%20Indonesia&descAlignY=74&descSize=15" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:1e1b4b,100:0891b2&height=135&section=header&text=MOREEZKY&fontSize=44&fontColor=f8fafc&fontAlignY=46&desc=Laravel%20%26%20Relational%20Schema%20%E2%80%A2%20ITATS&descAlignY=73&descSize=15" width="100%" alt="Header Rect" />
 
   <br/>
 
