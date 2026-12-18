@@ -1,55 +1,61 @@
-# Hi there, I'm Zaki 👋
+<div align="center">
 
-Informatics Student at Institut Teknologi Adhi Tama Surabaya. Still learning, always growing & exploring tech.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=170&section=header&text=Hi!%20I%27m%20Zaki&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Informatics%20Student%20%7C%20Laravel%20%26%20Database%20Modeling&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&repeat=true&width=640&lines=Institut+Teknologi+Adhi+Tama+Surabaya;Building+Web+Apps+%26+Relational+Schemas;Always+Learning%2C+Growing+%26+Exploring+Tech" alt="Typing SVG" />
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/Location-Surabaya%2C%20ID-0f172a?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Focus-Web%20%26%20DB%20Design-1e293b?style=for-the-badge&logo=databricks&logoColor=22d3ee" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Learn%20%26%20Collab-1e3a8a?style=for-the-badge&logo=github&logoColor=white" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+> Informatics Student at **Institut Teknologi Adhi Tama Surabaya**. Still learning, always growing & exploring tech—mulai dari merancang skema relasional (CDM/ERD), membangun aplikasi web berbasis Laravel, sampai bereksperimen dengan bahasa dan tools baru.
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-<table>
-  <tr>
-    <td><strong>Backend & DB</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Tools & Modeling</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/PowerDesigner-003366?style=for-the-badge&logo=sap&logoColor=white" />
-      <img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Exploring</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-      <img src="https://img.shields.io/badge/UI%2FUX-FF7262?style=for-the-badge&logo=figma&logoColor=white" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+| Kategori | Stack & Tools |
+| :--- | :--- |
+| **Backend & Database** | <img src="https://skillicons.dev/icons?i=php,laravel,mysql,java&theme=dark" /> |
+| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" /> |
+| **Modeling & Workflow** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" /><br/><img src="https://img.shields.io/badge/PowerDesigner-003366?style=flat-square&logo=sap&logoColor=white" /> <img src="https://img.shields.io/badge/Draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white" /> |
+| **Exploring Next** | <img src="https://skillicons.dev/icons?i=react,nodejs,go,rust,cpp,figma&theme=dark" /> |
+
+</div>
 
 ---
 
-## 📌 Highlights
-- **Database & Mobile Modeling:** Designing CDM/ERD & relational schemas (e.g., *Sistem Pengingat Obat* in PowerDesigner / Draw.io).
-- **Web & Mobile Practice:** Building CRUD apps, REST APIs, and Android utilities (e.g., `Android-Grade-Calculator`).
-- **Full-Stack Web (WIP):** Developing **Bakoel_Meduro** (Laravel web app; UI/UX & database still in revision).
+## 📌 Highlights & Projects
+
+<details open>
+  <summary><b>✨ Ringkasan Karya & Eksplorasi</b></summary>
+  <br/>
+  <ul>
+    <li><b>Database & Mobile Modeling:</b> Merancang CDM/ERD serta skema relasional (misalnya <i>Sistem Pengingat Obat</i> menggunakan PowerDesigner / Draw.io)[cite: 3].</li>
+    <li><b>Web & Mobile Practice:</b> Latihan CRUD, REST API, dan utilitas Android (misalnya <code>Android-Grade-Calculator</code>)[cite: 3].</li>
+    <li><b>Bakoel_Meduro <code>WIP</code>:</b> Aplikasi web Laravel (katalog menu, keranjang, checkout, pelacakan pesanan, dan panel admin)—UI/UX serta database masih dalam tahap revisi.</li>
+  </ul>
+</details>
+
+---
+
+## 📈 Activity & Snapshot
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Moreezky&theme=tokyonight&hide_border=true&ring=38BDF8&fire=22D3EE&currStreakLabel=E2E8F0" alt="GitHub Streak" />
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06b6d4,50:1d4ed8,100:0f172a&height=3&section=footer" width="100%" />
+  <sub>Built with curiosity in Surabaya • Keep shipping, keep revising.</sub>
+</div>
