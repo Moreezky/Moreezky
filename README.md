@@ -31,6 +31,7 @@ Informatics Student at Institut Teknologi Adhi Tama Surabaya. Still learning, al
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
       <img src="https://img.shields.io/badge/PowerDesigner-003366?style=for-the-badge&logo=sap&logoColor=white" />
+      <img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -49,5 +50,5 @@ Informatics Student at Institut Teknologi Adhi Tama Surabaya. Still learning, al
 ---
 
 ## 📌 Highlights
-- **Database & Mobile Modeling:** Designing CDM/ERD & relational schemas (e.g., *Sistem Pengingat Obat* in PowerDesigner)[cite: 3].
-- **Web & Mobile Practice:** Building CRUD apps, REST APIs, and Android utilities (e.g., `Android-Grade-Calculator`)[cite: 2].
+- **Database & Mobile Modeling:** Designing CDM/ERD & relational schemas (e.g., *Sistem Pengingat Obat* in PowerDesigner / Draw.io).
+- **Web & Mobile Practice:** Building CRUD apps, REST APIs, and Android utilities (e.g., `Android-Grade-Calculator`).
