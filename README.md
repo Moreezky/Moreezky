@@ -2,7 +2,7 @@
 
 ---
 
-## I'm Moreezky
+## I'm Zaki Fito Frey
 
 I'm an **Informatics Student, Web Developer, and Tech Enthusiast** passionate about building practical applications, designing efficient database structures, and continuously exploring new technologies.
 
