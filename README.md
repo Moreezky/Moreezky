@@ -52,3 +52,4 @@ Informatics Student at Institut Teknologi Adhi Tama Surabaya. Still learning, al
 ## 📌 Highlights
 - **Database & Mobile Modeling:** Designing CDM/ERD & relational schemas (e.g., *Sistem Pengingat Obat* in PowerDesigner / Draw.io).
 - **Web & Mobile Practice:** Building CRUD apps, REST APIs, and Android utilities (e.g., `Android-Grade-Calculator`).
+- **Full-Stack Web (WIP):** Developing **Bakoel_Meduro** (Laravel web app; UI/UX & database still in revision).
