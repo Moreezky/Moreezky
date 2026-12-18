@@ -52,5 +52,5 @@ Informatics Student at **Institut Teknologi Adhi Tama Surabaya**, born in Suraba
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Moreezky&theme=dracula&hide_border=true&ring=34D399&fire=10B981&currStreakLabel=ECFDF5" alt="Streak Stats" />
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:10b981,100:064e3b&height=4&section=footer" width="100%" />
-  <sub>No <code>.env</code>, no <code>vendor/</code>, no <code>node_modules/</code> in commits — just source &amp; iteration.</sub>
+
 </div>
