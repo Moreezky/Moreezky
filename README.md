@@ -1,3 +1,17 @@
+# Hi 👋 Welcome
+
+---
+
+## I'm Moreezky
+
+I'm an **Informatics Student, Web Developer, and Tech Enthusiast** passionate about building practical applications, designing efficient database structures, and continuously exploring new technologies.
+
+Currently studying at **Institut Teknologi Adhi Tama Surabaya**, with a focus on web engineering, relational data modeling, and clean, maintainable code.
+
+My GitHub is a collection of academic projects, development experiments, and learning journeys in software engineering.
+
+---
+
 <div align="center">
 
   <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=18&pause=1300&color=34D399&center=true&vCenter=true&repeat=true&width=660&lines=Institut+Teknologi+Adhi+Tama+Surabaya;Web+Engineering+%26+Relational+Data+Modeling;Still+learning%2C+always+growing+%26+exploring+tech" alt="Typing SVG" />
@@ -14,7 +28,11 @@
 
 ## 🧭 Overview
 
-Informatics Student at **Institut Teknologi Adhi Tama Surabaya**, born in Surabaya, Indonesia. Focused on practical web development, relational schema modeling, and keeping repositories tidy without local secrets or bloated dependencies.
+Informatics Student at **Institut Teknologi Adhi Tama Surabaya**, born in Surabaya, Indonesia.
+
+Focused on practical web development, relational schema modeling, and keeping repositories tidy without local secrets or bloated dependencies.
+
+Interested in building useful applications while improving software engineering fundamentals, UI/UX, and database design.
 
 ---
 
@@ -49,8 +67,19 @@ Informatics Student at **Institut Teknologi Adhi Tama Surabaya**, born in Suraba
 ## ⚡ Pulse
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Moreezky&theme=dracula&hide_border=true&ring=34D399&fire=10B981&currStreakLabel=ECFDF5" alt="Streak Stats" />
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Moreezky&theme=dracula&hide_border=true&ring=34D399&fire=10B981&currStreakLabel=ECFDF5" alt="GitHub Streak Stats" />
+
   <br/><br/>
+
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:10b981,100:064e3b&height=4&section=footer" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+  <sub>Building today. Improving tomorrow. 🌱</sub>
 
 </div>
