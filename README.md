@@ -1,9 +1,5 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:064e3b,55:0f766e,100:0f172a&height=145&section=header&text=MOREEZKY&fontSize=44&fontColor=ecfdf5&fontAlignY=48&desc=Informatics%20Student%20%E2%80%A2%20Surabaya%2C%20Indonesia&descAlignY=74&descSize=15" width="100%" alt="Header Banner" />
-
-  <br/>
-
   <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=18&pause=1300&color=34D399&center=true&vCenter=true&repeat=true&width=660&lines=Institut+Teknologi+Adhi+Tama+Surabaya;Web+Engineering+%26+Relational+Data+Modeling;Still+learning%2C+always+growing+%26+exploring+tech" alt="Typing SVG" />
 
   <br/><br/>
