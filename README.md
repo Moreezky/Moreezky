@@ -40,11 +40,21 @@ Interested in building useful applications while improving software engineering 
 
 <div align="center">
 
-| Core Engineering | Modeling & Sandbox |
-| :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=php,laravel,mysql,java&theme=dark" /><br/><sub>PHP · Laravel · MySQL · Java</sub> | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" /><br/><sub>Git · GitHub · VS Code · Figma</sub> |
-| <img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" /><br/><sub>HTML · CSS · JS · Tailwind</sub> | <img src="https://skillicons.dev/icons?i=react,nodejs,go,rust,cpp&theme=dark" /><br/><sub>Exploring: React · Node · Go · Rust · C++</sub> |
-| **Database & System Modeling** | <img src="https://img.shields.io/badge/PowerDesigner-065f46?style=flat-square&logo=sap&logoColor=ecfdf5" /> <img src="https://img.shields.io/badge/Draw.io-0f766e?style=flat-square&logo=diagramsdotnet&logoColor=ecfdf5" /> |
+  <b>Core Engineering</b><br/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,java,html,css,js,tailwind&theme=dark&perline=4" alt="Core Engineering" /><br/>
+  <sub>PHP · Laravel · MySQL · Java · HTML · CSS · JS · Tailwind</sub>
+
+  <br/><br/>
+
+  <b>Workflow &amp; Exploring</b><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,react,nodejs,go,rust,cpp&theme=dark&perline=5" alt="Workflow and Exploring" /><br/>
+  <sub>Git · GitHub · VS Code · Figma · Exploring: React · Node · Go · Rust · C++</sub>
+
+  <br/><br/>
+
+  <b>Database &amp; System Modeling</b><br/>
+  <img src="https://img.shields.io/badge/PowerDesigner-0f172a?style=flat-square&logo=sap&logoColor=34d399" alt="PowerDesigner" />
+  <img src="https://img.shields.io/badge/Draw.io-0f172a?style=flat-square&logo=diagramsdotnet&logoColor=38bdf8" alt="Draw.io" />
 
 </div>
 
