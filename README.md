@@ -38,23 +38,33 @@ Interested in building useful applications while improving software engineering 
 
 ## 🧩 Stack Breakdown
 
+## 🧩 Stack Breakdown
+
 <div align="center">
 
-  <b>Core Engineering</b><br/>
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,java,html,css,js,tailwind&theme=dark&perline=4" alt="Core Engineering" /><br/>
-  <sub>PHP · Laravel · MySQL · Java · HTML · CSS · JS · Tailwind</sub>
+  <b>Backend &amp; Data</b><br/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,java&theme=dark" alt="Backend and Data" /><br/>
+  <sub>PHP · Laravel · MySQL · Java</sub>
 
   <br/><br/>
 
-  <b>Workflow &amp; Exploring</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,react,nodejs,go,rust,cpp&theme=dark&perline=5" alt="Workflow and Exploring" /><br/>
-  <sub>Git · GitHub · VS Code · Figma · Exploring: React · Node · Go · Rust · C++</sub>
+  <b>Frontend &amp; Mobile</b><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,kotlin&theme=dark" alt="Frontend and Mobile" /><br/>
+  <sub>HTML · CSS · JS · Tailwind · Kotlin</sub>
 
   <br/><br/>
 
-  <b>Database &amp; System Modeling</b><br/>
+  <b>Modeling &amp; Version Control</b><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git and Editors" /><br/>
   <img src="https://img.shields.io/badge/PowerDesigner-0f172a?style=flat-square&logo=sap&logoColor=34d399" alt="PowerDesigner" />
-  <img src="https://img.shields.io/badge/Draw.io-0f172a?style=flat-square&logo=diagramsdotnet&logoColor=38bdf8" alt="Draw.io" />
+  <img src="https://img.shields.io/badge/Draw.io-0f172a?style=flat-square&logo=diagramsdotnet&logoColor=38bdf8" alt="Draw.io" /><br/>
+  <sub>Git · GitHub · VS Code · Figma · PowerDesigner · Draw.io</sub>
+
+  <br/><br/>
+
+  <b>Radar / Sandbox</b><br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,go,rust,cpp&theme=dark" alt="Radar and Sandbox" /><br/>
+  <sub>React · Node.js · Go · Rust · C++</sub>
 
 </div>
 
