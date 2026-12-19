@@ -40,7 +40,7 @@ Interested in building useful applications while improving software engineering 
 
 <div align="center">
 
-  <b>Backend &amp; Data</b><br/>
+  <b>Backend &amp; Database</b><br/>
   <img src="https://skillicons.dev/icons?i=php,laravel,mysql,java&theme=dark" alt="Backend and Data" /><br/>
   <sub>PHP · Laravel · MySQL · Java</sub>
 
