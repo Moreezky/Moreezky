@@ -38,8 +38,6 @@ Interested in building useful applications while improving software engineering 
 
 ## 🧩 Stack Breakdown
 
-## 🧩 Stack Breakdown
-
 <div align="center">
 
   <b>Backend &amp; Data</b><br/>
